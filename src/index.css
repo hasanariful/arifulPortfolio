@@ -1,0 +1,29 @@
+@import "tailwindcss";
+
+
+.swiper-pagination-bullet {
+  background: #bae6fd !important;
+  opacity: 0.6;
+  width: 10px;
+  height: 10px;
+}
+
+.swiper-pagination-bullet-active {
+  background: #0ea5e9 !important;
+  opacity: 1;
+  width: 25px; 
+  border-radius: 5px;
+}
+
+.swiper-pagination {
+  bottom: -5px !important; 
+}
+
+.swiper-wrapper {
+  display: flex !important;
+}
+
+
+
+
+
