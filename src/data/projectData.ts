@@ -1,4 +1,5 @@
 import Arifportfolio from "../assets/arifportfolio.png"
+import ArifulMern from "../assets/arifulMern.png"
 import Beatlsteam from "../assets/beatlsteam.png"
 import Emprisenn from "../assets/emprisenn.png"
 import Calculatorscn from "../assets/calculatorscn.png"
@@ -7,6 +8,12 @@ import Tinyone from "../assets/tinyone.png"
 import Studyabroad from "../assets/studyabroad.png"
 
 export const projectsData = [
+  {
+    title: "Portfolio Website",
+    image: ArifulMern,
+    link: "https://ariful-portfolio-mu.vercel.app/",
+    tech: "React, JS, Tailwind",
+  },
   {
     title: "Portfolio Website",
     image: Arifportfolio,
